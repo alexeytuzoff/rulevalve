@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="360" viewBox="0 0 880 360" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">
+  <title>rulevalve one-way check valve architecture</title>
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker>
+    <marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker>
+  </defs>
+  <rect x="1" y="1" width="878" height="358" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#0f172a">rulevalve — one-way rule and memory valve</text>
+  <text x="24" y="48" fill="#475569">Git is canonical · SQLite FTS5 is transient · nothing flows back into instructions</text>
+
+  <!-- Trusted Git canon -->
+  <text x="24" y="78" font-weight="700" fill="#047857">TRUSTED GIT CANON</text>
+  <rect x="24" y="88" width="150" height="38" rx="6" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+  <text x="99" y="112" text-anchor="middle" fill="#065f46" font-weight="600">rules/ (active)</text>
+  <rect x="24" y="136" width="150" height="38" rx="6" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+  <text x="99" y="160" text-anchor="middle" fill="#065f46" font-weight="600">examples/ (approved)</text>
+
+  <path d="M174,107 L222,128" stroke="#047857" stroke-width="2" fill="none" marker-end="url(#g)"/>
+  <path d="M174,155 L222,136" stroke="#047857" stroke-width="2" fill="none" marker-end="url(#g)"/>
+  <rect x="224" y="108" width="160" height="48" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <text x="304" y="128" text-anchor="middle" fill="#0f172a" font-weight="600">Transient SQLite FTS5</text>
+  <text x="304" y="145" text-anchor="middle" fill="#475569" font-size="11">.rulevalve/ (gitignored)</text>
+
+  <path d="M384,132 L428,132" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#s)"/>
+  <polygon points="432,108 512,132 432,156" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
+  <line x1="514" y1="106" x2="514" y2="158" stroke="#047857" stroke-width="4"/>
+  <text x="470" y="176" text-anchor="middle" fill="#065f46" font-weight="700">One-Way Valve</text>
+  <text x="470" y="190" text-anchor="middle" fill="#475569" font-size="11">trusted = 1 only</text>
+
+  <path d="M518,132 L586,132" stroke="#047857" stroke-width="2" fill="none" marker-end="url(#g)"/>
+  <rect x="590" y="70" width="266" height="124" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <text x="606" y="94" fill="#0f172a" font-weight="600">Outputs (verified, hashed)</text>
+  <text x="606" y="116" fill="#334155">• Context Pack (query + context_hash)</text>
+  <text x="606" y="136" fill="#334155">• AGENTS.md / CLAUDE.md / Cursor</text>
+  <text x="606" y="156" fill="#334155">• Read-Only MCP (stdio)</text>
+  <text x="606" y="176" fill="#334155">• Offline Lint (CI / pre-commit)</text>
+
+  <!-- Ratification side-gate -->
+  <rect x="24" y="214" width="150" height="38" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="99" y="238" text-anchor="middle" fill="#0f172a" font-weight="600">feedback/ (candidate)</text>
+  <path d="M174,233 L222,233" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#s)"/>
+  <rect x="224" y="214" width="220" height="38" rx="6" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
+  <text x="334" y="238" text-anchor="middle" fill="#92400e" font-weight="600">Manual --write --author-confirmed</text>
+  <path d="M334,214 C334,196 120,196 104,178" stroke="#047857" stroke-width="2" fill="none" marker-end="url(#g)"/>
+  <text x="250" y="200" fill="#065f46" font-size="11">promote → rules/ (active)</text>
+  <path d="M444,233 L500,233" stroke="#334155" stroke-width="1.5" fill="none" stroke-dasharray="4 3" marker-end="url(#s)"/>
+  <text x="506" y="237" fill="#475569" font-size="11">deprecate → status: deprecated (exits context)</text>
+
+  <!-- Blocked backflow -->
+  <text x="24" y="284" font-weight="700" fill="#b91c1c">BLOCKED BACKFLOW (untrusted)</text>
+  <rect x="24" y="294" width="120" height="34" rx="6" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="84" y="315" text-anchor="middle" fill="#991b1b">observations/</text>
+  <rect x="154" y="294" width="120" height="34" rx="6" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="214" y="315" text-anchor="middle" fill="#991b1b">publications/</text>
+  <rect x="284" y="294" width="110" height="34" rx="6" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="339" y="315" text-anchor="middle" fill="#991b1b">Model QA</text>
+  <rect x="404" y="294" width="140" height="34" rx="6" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="474" y="315" text-anchor="middle" fill="#991b1b">Prompt Injections</text>
+  <path d="M544,311 L626,311" stroke="#b91c1c" stroke-width="2" fill="none" marker-end="url(#r)"/>
+  <rect x="630" y="284" width="12" height="54" fill="#b91c1c"/>
+  <text x="654" y="306" fill="#b91c1c" font-weight="700" font-size="13">BLOCKED (No Backflow)</text>
+  <text x="654" y="324" fill="#475569" font-size="11">never in query · export · lint</text>
+</svg>
