@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rulevalve"
+version = "0.1.0"
+description = "A one-way rule and memory valve for AI writing and agent pipelines: Git canon, transient SQLite FTS5, zero dependencies."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["llm", "agents", "prompt-engineering", "sqlite", "fts5", "mcp", "linter"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Operating System :: OS Independent",
+  "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.scripts]
+rulevalve = "rulevalve.cli:main"
+
+[tool.setuptools]
+packages = ["rulevalve"]

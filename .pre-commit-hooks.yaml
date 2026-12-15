@@ -1,0 +1,16 @@
+- id: rulevalve-doctor
+  name: rulevalve doctor
+  description: Validate rulevalve workspace frontmatter, ids, regexes and trust layout.
+  entry: rulevalve doctor
+  args: ["--root", "."]
+  language: python
+  pass_filenames: false
+  always_run: true
+
+- id: rulevalve-lint
+  name: rulevalve lint
+  description: Offline style firewall using forbid_phrases / forbid_regex from active rules.
+  entry: rulevalve lint
+  args: ["--root", ".", "--repo", "my-project"]
+  language: python
+  types_or: [markdown, text]
